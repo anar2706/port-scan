@@ -1,0 +1,13 @@
+services:
+  port-scan:
+    build: .
+    container_name: port-scan
+    restart: unless-stopped
+    # Raw sockets for naabu SYN scans. Drop this and naabu falls back to slower
+    # CONNECT scans.
+    cap_add:
+      - NET_RAW
+    ports:
+      # No auth on the endpoint — restrict exposure to the main server with a host
+      # firewall / security group, or bind to a private interface here.
+      - "6600:6600"
