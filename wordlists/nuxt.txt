@@ -1,0 +1,9 @@
+__nuxt_error
+_nuxt/builds/latest.json
+_payload.json
+api/_content/query
+__nuxt_devtools__/client
+api/health
+api/auth/session
+api/hello
+api/config

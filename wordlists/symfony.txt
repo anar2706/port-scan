@@ -1,0 +1,6 @@
+_profiler
+_profiler/latest
+_profiler/phpinfo
+_wdt
+app_dev.php
+config.php

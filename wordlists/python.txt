@@ -1,0 +1,9 @@
+docs
+redoc
+openapi.json
+api/docs
+api/openapi.json
+console
+admin/
+flower
+metrics

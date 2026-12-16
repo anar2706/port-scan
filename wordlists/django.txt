@@ -1,0 +1,15 @@
+admin/
+admin/login/
+__debug__/
+api/schema/
+api/schema/swagger-ui/
+api/docs/
+silk/
+rosetta/
+accounts/login/
+api-auth/login/
+static/admin/
+media/
+jet/
+grappelli/
+graphql

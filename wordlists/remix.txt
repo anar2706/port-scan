@@ -1,0 +1,4 @@
+__manifest
+healthcheck
+resources/healthcheck
+build/

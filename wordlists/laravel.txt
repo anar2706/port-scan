@@ -1,0 +1,14 @@
+telescope
+telescope/requests
+horizon
+horizon/api/stats
+_ignition/health-check
+_debugbar/open
+storage/logs/laravel.log
+nova
+sanctum/csrf-cookie
+api/user
+log-viewer
+pulse
+filament
+admin

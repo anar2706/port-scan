@@ -1,0 +1,7 @@
+_app/version.json
+_app/env.js
+__data.json
+auth/session
+auth/providers
+auth/csrf
+api/health

@@ -1,0 +1,9 @@
+debug/pprof/
+debug/pprof/cmdline
+debug/pprof/goroutine
+debug/vars
+metrics
+healthz
+readyz
+livez
+version

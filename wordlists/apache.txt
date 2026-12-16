@@ -1,0 +1,9 @@
+server-status
+server-info
+balancer-manager
+jkstatus
+cgi-bin/
+cgi-bin/printenv
+cgi-bin/test-cgi
+manual/
+icons/

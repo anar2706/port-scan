@@ -1,0 +1,14 @@
+package.json
+package-lock.json
+yarn.lock
+server.js
+app.js
+api-docs
+status
+metrics
+socket.io/
+graphql
+node_modules/
+appmetrics-dash
+swagger-stats/ui
+admin/queues

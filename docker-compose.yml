@@ -8,6 +8,18 @@ services:
     cap_add:
       - NET_RAW
     ports:
-      # No auth on the endpoint — restrict exposure to the main server with a host
-      # firewall / security group, or bind to a private interface here.
-      - "6600:6600"
+      # No auth on the endpoint: localhost only, exposed to the tailnet with
+      # `tailscale serve --bg --tcp 6600 tcp://127.0.0.1:6600`.
+      - "127.0.0.1:6600:6600"
+    # ffuf goes through the middleware's forward proxy (http://middleware:8081 on
+    # its compose network); MW_PROXIES is the fallback when it is down.
+    env_file:
+      - ../go-middleware/.env
+    networks:
+      - default
+      - go-middleware
+
+networks:
+  go-middleware:
+    name: go-middleware_default
+    external: true
